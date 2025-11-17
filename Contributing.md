@@ -40,8 +40,11 @@ If you are contributing resources to our list, please ensure they are referenced
 |**Sustainable Development and Operations** | [Sustainable Development and Operations Section](./README.md#sustainable-development-and-operations) | [Sustainable Development and Operations Directory](./Sustainable-Development-and-Operations) |[Directory Table](./Sustainable-Development-and-Operations/README.md#technical-expertise-table)|
 |**Sustainable Hardware and Infrastructure** | [Sustainable Hardware and Infrastructure Section](./README.md#sustainable-hardware-and-infrastructure) | [Sustainable Hardware and Infrastructure Directory](./Sustainable-Hardware-and-Infrastructure) |[Directory Table](./Sustainable-Hardware-and-Infrastructure/README.md#technical-expertise-table)|
 
+<<<<<<< HEAD
 
 
+=======
+>>>>>>> main
 
 
 
